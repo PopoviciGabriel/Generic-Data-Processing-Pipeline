@@ -1,0 +1,4 @@
+Generic Processing Pipeline
+
+„A generic data processing pipeline using templates, polymorphism, smart pointers, and the Factory pattern. 
+Demonstrates ownership management, extensibility, and separation of concerns.”
